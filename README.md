@@ -27,6 +27,7 @@ This repo has all my accepted Leetcode solutions
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/onlydevyanisingh/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/onlydevyanisingh/LEETCODE-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,4 +36,8 @@ This repo has all my accepted Leetcode solutions
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/onlydevyanisingh/LEETCODE-Solutions/tree/master/3842-toggle-light-bulbs) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/onlydevyanisingh/LEETCODE-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
